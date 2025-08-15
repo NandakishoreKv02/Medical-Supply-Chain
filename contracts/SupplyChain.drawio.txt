@@ -1,0 +1,89 @@
+<mxGraphModel>
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- Bank Entity -->
+    <mxCell id="bank" value="Bank" style="shape=rectangle;" vertex="1" parent="1">
+      <mxGeometry x="250" y="50" width="120" height="60" as="geometry" />
+    </mxCell>
+    
+    <!-- Bank Attributes -->
+    <mxCell id="bank_id" value="bank_id (PK)" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="200" y="10" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="bank_name" value="name" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="400" y="50" width="80" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="bank_location" value="location" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="400" y="100" width="80" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="bank_address" value="address" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="100" y="50" width="80" height="40" as="geometry" />
+    </mxCell>
+
+    <!-- Branch Entity -->
+    <mxCell id="branch" value="Branch" style="shape=rectangle;" vertex="1" parent="1">
+      <mxGeometry x="250" y="150" width="120" height="60" as="geometry" />
+    </mxCell>
+    
+    <!-- Branch Attributes -->
+    <mxCell id="branch_id" value="branchId (PK)" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="200" y="120" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="branch_name" value="branch_name" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="400" y="150" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="branch_address" value="address" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="100" y="150" width="100" height="40" as="geometry" />
+    </mxCell>
+
+    <!-- Customer Entity -->
+    <mxCell id="customer" value="Customer" style="shape=rectangle;" vertex="1" parent="1">
+      <mxGeometry x="50" y="250" width="120" height="60" as="geometry" />
+    </mxCell>
+    
+    <!-- Customer Attributes -->
+    <mxCell id="customer_id" value="customerId (PK)" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="20" y="220" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="customer_name" value="customer_name" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="180" y="250" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="customer_address" value="address" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="20" y="280" width="100" height="40" as="geometry" />
+    </mxCell>
+
+    <!-- Account Entity -->
+    <mxCell id="account" value="Account" style="shape=rectangle;" vertex="1" parent="1">
+      <mxGeometry x="250" y="250" width="120" height="60" as="geometry" />
+    </mxCell>
+    
+    <!-- Account Attributes -->
+    <mxCell id="account_no" value="account_no (PK)" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="230" y="220" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="account_type" value="account_type" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="380" y="250" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="balance_amount" value="balance_amount" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="230" y="280" width="100" height="40" as="geometry" />
+    </mxCell>
+
+    <!-- Loan Entity -->
+    <mxCell id="loan" value="Loan" style="shape=rectangle;" vertex="1" parent="1">
+      <mxGeometry x="450" y="250" width="120" height="60" as="geometry" />
+    </mxCell>
+    
+    <!-- Loan Attributes -->
+    <mxCell id="loan_id" value="loanId (PK)" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="430" y="220" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="loan_type" value="loanType" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="580" y="250" width="100" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="loan_amount" value="loan_amount" style="ellipse;" vertex="1" parent="1">
+      <mxGeometry x="430" y="280" width="100" height="40" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
